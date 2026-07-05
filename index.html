@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add Image to Image Online - Overlay Photo on Picture</title>
+  <meta name="description" content="Add image to image online for free. Upload a picture, place another image or logo on top, adjust size and opacity, then download a PNG.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f2efea">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Add Image to Image Online - Overlay Photo on Picture">
+  <meta property="og:description" content="Upload a picture, place another image or logo on top, adjust size and opacity, then download a PNG.">
+  <meta property="og:image" content="preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Add Image to Image Online",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web",
+    "description": "Add one image on top of another image in your browser and download the result as a PNG.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Add Image to Image home">
+      <span class="brand-mark">+</span>
+      <span>Image Atelier</span>
+    </a>
+    <nav class="nav">
+      <a href="#tool">Tool</a>
+      <a href="#how">How</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="tool">
+      <div class="hero-copy">
+        <div class="title-stack">
+          <p class="eyebrow">Browser-based image composition</p>
+          <h1>Add Image to Image Online</h1>
+        </div>
+        <p class="subhead">A clean little studio for placing a logo, sticker, product shot, watermark, or second picture on top of any image. Compose in the browser, then export a crisp PNG.</p>
+      </div>
+
+      <div class="tool-shell" aria-label="Image overlay editor">
+        <div class="tool-ribbon">Overlay Studio</div>
+        <aside class="controls">
+          <p class="panel-kicker">Compose</p>
+          <div class="control-block">
+            <span class="step">1</span>
+            <label class="file-drop">
+              <span>Base image</span>
+              <strong id="baseName">Choose image</strong>
+              <input id="baseInput" type="file" accept="image/*">
+            </label>
+          </div>
+
+          <div class="control-block">
+            <span class="step">2</span>
+            <label class="file-drop">
+              <span>Overlay image</span>
+              <strong id="overlayName">Choose image</strong>
+              <input id="overlayInput" type="file" accept="image/*">
+            </label>
+          </div>
+
+          <div class="range-block">
+            <label for="scaleInput">Size</label>
+            <input id="scaleInput" type="range" min="10" max="300" value="100">
+          </div>
+
+          <div class="range-block">
+            <label for="opacityInput">Opacity</label>
+            <input id="opacityInput" type="range" min="5" max="100" value="100">
+          </div>
+
+          <div class="button-grid">
+            <button id="centerButton" type="button">Center</button>
+            <button id="resetButton" type="button">Reset</button>
+            <button id="sampleButton" type="button">Sample</button>
+          </div>
+
+          <button class="download" id="downloadButton" type="button" disabled>Download PNG</button>
+          <p class="status" id="statusLine">Upload a base image to start.</p>
+          <p class="dimensions" id="dimensionLine">Waiting for images</p>
+        </aside>
+
+        <div class="canvas-stage">
+          <div class="stage-label">Canvas Preview</div>
+          <canvas id="editorCanvas" aria-label="Image composition preview"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-band" id="how">
+      <div class="content-inner">
+        <h2>Overlay Photo on Picture in Your Browser</h2>
+        <div class="copy-grid">
+          <p>Use this tool when you need to add one image to another image without opening a heavy editor. The page runs locally in your browser, so the images stay on your device.</p>
+          <p>It works well for adding a logo to a product photo, placing a sticker on a picture, making a quick watermark, or combining two screenshots before sharing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-band light" id="faq">
+      <div class="content-inner">
+        <h2>FAQ</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Can I add a logo to a photo?</summary>
+            <p>Yes. Upload the photo as the base image, upload the logo as the overlay image, drag it into place, adjust opacity, and download the PNG.</p>
+          </details>
+          <details>
+            <summary>Are my images uploaded to a server?</summary>
+            <p>No. The editor uses the browser Canvas API. The image composition happens on your device.</p>
+          </details>
+          <details>
+            <summary>What image formats are supported?</summary>
+            <p>Common browser-supported image formats work, including JPG, PNG, WebP, and GIF first frames. The final download is PNG.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Add Image to Image Online</span>
+    <span>Free browser-based photo overlay tool</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
